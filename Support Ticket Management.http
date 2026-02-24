@@ -1,0 +1,6 @@
+@Support_Ticket_Management_HostAddress = http://localhost:5000
+
+GET {{Support_Ticket_Management_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

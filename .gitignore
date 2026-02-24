@@ -1,0 +1,5 @@
+# Add all your files (respecting the .gitignore)
+git add .
+
+# Create your first commit
+git commit -m "Initial commit"

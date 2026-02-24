@@ -1,0 +1,148 @@
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\appsettings.Development.json
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\appsettings.json
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Support Ticket Management.staticwebassets.endpoints.json
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Support Ticket Management.exe
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Support Ticket Management.deps.json
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Support Ticket Management.runtimeconfig.json
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Support Ticket Management.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Support Ticket Management.pdb
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Azure.Core.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Azure.Identity.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Humanizer.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.OpenApi.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Mono.TextTemplating.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.ClientModel.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.CodeDom.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.Composition.Convention.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.Composition.Hosting.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.Composition.Runtime.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.Composition.TypedParts.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.Drawing.Common.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.Memory.Data.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.Runtime.Caching.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.Security.Permissions.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\System.Windows.Extensions.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\Support Ticket Management.csproj.AssemblyReference.cache
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\rpswa.dswa.cache.json
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\Support Ticket Management.GeneratedMSBuildEditorConfig.editorconfig
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\Support Ticket Management.AssemblyInfoInputs.cache
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\Support Ticket Management.AssemblyInfo.cs
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\Support Ticket Management.csproj.CoreCompileInputs.cache
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\Support Ticket Management.MvcApplicationPartsAssemblyInfo.cs
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\Support Ticket Management.MvcApplicationPartsAssemblyInfo.cache
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\rjimswa.dswa.cache.json
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\scopedcss\bundle\Support Ticket Management.styles.css
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\staticwebassets.build.json
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\staticwebassets.build.json.cache
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\staticwebassets.development.json
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\Support .2B782364.Up2Date
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\Support Ticket Management.dll
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\refint\Support Ticket Management.dll
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\Support Ticket Management.pdb
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\Support Ticket Management.genruntimeconfig.cache
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\ref\Support Ticket Management.dll
+D:\Backend\Support Ticket Management\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\BCrypt.Net-Next.dll
+D:\Backend\Support Ticket Management\bin\Debug\net8.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
